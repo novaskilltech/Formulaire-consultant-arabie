@@ -102,17 +102,71 @@
     }
     .brand-container {
       display: flex;
-      align-items: center;
-      gap: 12px;
-      margin-bottom: 20px;
+      justify-content: center;
+      margin-bottom: 24px;
     }
     .brand-logo {
-      max-height: 60px;
+      max-height: 120px;
       width: auto;
-      border-radius: 8px;
+      border-radius: 12px;
       background: white;
+      padding: 10px 24px;
+      box-shadow: var(--shadow-lg);
+      transition: var(--transition);
+    }
+    .brand-logo:hover {
+      transform: scale(1.03);
+    }
+    .partnership-intro {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 24px;
+      margin: 32px 0;
+    }
+    .partner-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-color);
+      border-radius: var(--radius);
+      padding: 28px;
+      box-shadow: var(--shadow-md);
+      transition: var(--transition);
+    }
+    .partner-card:hover {
+      transform: translateY(-2px);
+      box-shadow: var(--shadow-lg);
+      border-color: var(--gold);
+    }
+    .partner-card h3 {
+      color: var(--gold);
+      margin-top: 0;
+      font-size: 20px;
+      font-weight: 700;
+      border-bottom: 2px solid var(--gold-soft);
+      padding-bottom: 10px;
+      margin-bottom: 15px;
+    }
+    .partner-card p {
+      font-size: 15px;
+      color: var(--text-main);
+      margin: 0 0 10px;
+    }
+    .partner-card ul {
+      padding-right: 20px;
+      margin: 0;
+    }
+    .partner-card li {
+      margin-bottom: 8px;
+      font-size: 14.5px;
+    }
+    .badge-b2b {
+      display: inline-block;
       padding: 6px 12px;
-      box-shadow: var(--shadow-sm);
+      background: var(--gold-soft);
+      color: var(--gold-text);
+      border-radius: 8px;
+      font-size: 13px;
+      font-weight: 700;
+      margin-bottom: 15px;
     }
     .eyebrow {
       display: inline-flex;
@@ -592,15 +646,51 @@
       <div class="brand-container">
         <img src="logo.png" alt="Easy Hijra Logo" class="brand-logo">
       </div>
-      <span class="eyebrow">طلب عرض سعر تفصيلي للمستثمر الأجنبي</span>
-      <h1>استبيان تأسيس شركة في المملكة العربية السعودية</h1>
-      <p class="subtitle">يرجى تحديد جميع الخدمات المشمولة في عرضكم، وإدخال الأسعار والرسوم الإضافية بوضوح، حتى يمكن مقارنة العروض على أساس موحد.</p>
-      <div class="recipient">إرسال النتائج إلى: omrayanair@gmail.com</div>
+      <span class="eyebrow">بوابة الشراكة الاستراتيجية B2B</span>
+      <h1>برنامج الشراكة لتأسيس الشركات | Easy Hijra</h1>
+      <p class="subtitle">شراكة بناءة لربط المستثمرين والشركات الأوروبية بمكاتب الاستشارات المعتمدة في المملكة العربية السعودية.</p>
+      <div class="recipient">إرسال طلب الشراكة إلى: omrayanair@gmail.com</div>
       <div class="exchange-badge">سعر التحويل المعتمد: 1 يورو = 4.2 ريال سعودي</div>
     </div>
   </header>
 
   <main class="container">
+    <!-- قسم التعريف بالشراكة B2B -->
+    <section class="partnership-section">
+      <div class="badge-b2b">شراكة نمو متبادلة للشركاء المحليين 🤝</div>
+      <h2 style="font-size: 24px; margin-top: 0; margin-bottom: 12px; font-weight: 800;">جسر استثماري بين أوروبا والمملكة العربية السعودية</h2>
+      <p style="font-size: 16px; color: var(--text-muted); line-height: 1.8; margin-bottom: 24px;">
+        نحن في <strong>Easy Hijra</strong> نعمل كشريك وموجه للمستثمرين ورواد الأعمال من أوروبا (وخاصة فرنسا) الراغبين في نقل أعمالهم أو الاستثمار في المملكة العربية السعودية. نسعى لبناء شراكات متينة مع مكاتب استشارات ومحاماة سعودية متميزة لتولي كافة المعاملات النظامية والتأسيس الفعلي على الأرض.
+      </p>
+
+      <div class="partnership-intro">
+        <!-- ماذا نقدم لكم -->
+        <div class="partner-card">
+          <h3>ماذا نقدم لكم كشركاء? 📈</h3>
+          <ul>
+            <li><strong>تدفق مستمر للعملاء:</strong> توجيه مستمر لمستثمرين جادين ومستعدين لبدء إجراءاتهم وتأسيس شركاتهم.</li>
+            <li><strong>تسهيل التواصل والترجمة:</strong> نتكفل بالتواصل مع العملاء باللغات الفرنسية والإنجليزية وإعداد ملفاتهم التأسيسية لتسهيل عملكم.</li>
+            <li><strong>ملاءة مالية وفلترة مسبقة:</strong> لا نحيل إليكم إلا العملاء الذين تم التأكد من جديتهم وملاءتهم المالية تمامًا.</li>
+          </ul>
+        </div>
+
+        <!-- ما ننتظره منكم -->
+        <div class="partner-card">
+          <h3>ما ننتظره من الشريك المحلي؟ ⚖️</h3>
+          <ul>
+            <li><strong>الشفافية المطلقة في الأسعار:</strong> تحديد واضح وتفصيلي لأتعابكم والرسوم الحكومية لتجنب أي تكاليف مخفية أو مفاجئة للعميل.</li>
+            <li><strong>الخبرة والامتثال النظامي:</strong> معرفة تامة بالأنظمة والإجراءات المحلية لضمان تأسيس قانوني سليم وناجح.</li>
+            <li><strong>الالتزام والسرعة:</strong> الجدية التامة في التعامل، وسرعة الرد، والمهنية المطلقة في إنجاز المعاملات.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="intro" style="border-right-color: var(--gold); margin-bottom: 30px;">
+        <p style="font-weight: 700; color: var(--gold-text); font-size: 16px; margin-bottom: 8px;">لماذا هذا الاستبيان؟</p>
+        <p>الشفافية الكاملة هي حجر الأساس لشراكة موثوقة. تم إعداد هذا الاستبيان لتقييم عروضكم وخدماتكم بدقة ومقارنتها بشكل موضوعي وعادل، وتفادي أي غموض في الأسعار. <strong>تعبئة هذا الاستبيان بالكامل شرط أساسي لدراسة طلب الشراكة والبدء في توجيه العملاء إليكم.</strong></p>
+        <p style="margin-top: 8px;">💡 <em>إذا كانت لديكم أي اقتراحات أو إضافات نظامية لتطوير هذا النموذج، يسعدنا استقبالها في خانة "ملاحظات إضافية" في نهاية الاستبيان.</em></p>
+      </div>
+    </section>
     <div class="toolbar">
       <div class="progress-area">
         <div class="progress-text">
