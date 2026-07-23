@@ -100,6 +100,20 @@
       position: relative;
       z-index: 2;
     }
+    .brand-container {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 20px;
+    }
+    .brand-logo {
+      max-height: 60px;
+      width: auto;
+      border-radius: 8px;
+      background: white;
+      padding: 6px 12px;
+      box-shadow: var(--shadow-sm);
+    }
     .eyebrow {
       display: inline-flex;
       align-items: center;
@@ -575,6 +589,9 @@
 <body>
   <header class="hero">
     <div class="hero-inner">
+      <div class="brand-container">
+        <img src="logo.png" alt="Easy Hijra Logo" class="brand-logo">
+      </div>
       <span class="eyebrow">طلب عرض سعر تفصيلي للمستثمر الأجنبي</span>
       <h1>استبيان تأسيس شركة في المملكة العربية السعودية</h1>
       <p class="subtitle">يرجى تحديد جميع الخدمات المشمولة في عرضكم، وإدخال الأسعار والرسوم الإضافية بوضوح، حتى يمكن مقارنة العروض على أساس موحد.</p>
